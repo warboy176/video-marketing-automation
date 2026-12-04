@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>video-marketing-automation — A free, open rebuild of the &quot;AI runs my…</title>
+<meta name="description" content="A free, open rebuild of the &quot;AI runs my video marketing&quot; pipeline — no paid API, no DM funnel.">
+<link rel="canonical" href="https://warboy176.github.io/video-marketing-automation/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="content-automation, ffmpeg, hacker-news-api, ollama, python, script-generation, short-form-video, video-marketing">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="video-marketing-automation — A free, open rebuild of the &quot;AI runs my…">
+<meta property="og:description" content="A free, open rebuild of the &quot;AI runs my video marketing&quot; pipeline — no paid API, no DM funnel.">
+<meta property="og:url" content="https://warboy176.github.io/video-marketing-automation/">
+<meta property="og:image" content="https://warboy176.github.io/video-marketing-automation/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="video-marketing-automation — A free, open rebuild of the &quot;AI runs my…">
+<meta name="twitter:description" content="A free, open rebuild of the &quot;AI runs my video marketing&quot; pipeline — no paid API, no DM funnel.">
+<meta name="twitter:image" content="https://warboy176.github.io/video-marketing-automation/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "video-marketing-automation", "description": "A free, open rebuild of the \"AI runs my video marketing\" pipeline — no paid API, no DM funnel.", "url": "https://warboy176.github.io/video-marketing-automation/", "codeRepository": "https://github.com/warboy176/video-marketing-automation", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "content-automation, ffmpeg, hacker-news-api, ollama, python, script-generation, short-form-video, video-marketing", "image": "https://warboy176.github.io/video-marketing-automation/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ video-marketing-automation</span></nav><a class="btn" href="https://github.com/warboy176/video-marketing-automation">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>video-marketing-automation</h1>
+<p class="lede">DM &#x27;PLAYBOOK&#x27;? Or just take the code.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/video-marketing-automation">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p><img src="cover.png" alt="video-marketing-automation" width="100%"></p>
+
+<p><strong>A free, open rebuild of the "AI runs my video marketing" pipeline — no paid API, no DM funnel.</strong></p>
+<p>An Instagram account (li.workflow) is running a comment-"PLAYBOOK"-for-DM funnel claiming one founder lets Codex handle the topic, script, and editing for short videos that "bring in customers," and that his inbox is now too full to answer everyone. Maybe true, maybe not — there's no way to check from a post. What <em>is</em> checkable is whether the actual pipeline (topic → script → edited video) can be built for free with open tools. It can. This is that pipeline: a real trending-topic scraper, a script-template library, and an ffmpeg-based video renderer, chained together in about 250 lines of Python.</p>
+<h2>What it does</h2>
+<ul>
+<li><strong>Scrapes a topic.</strong> <code>scraper.py</code> pulls current front-page titles from the Hacker News public API (keyless, no login) as a stand-in trend source, with one retry and a fixed offline fallback list.</li>
+<li><strong>Writes a script.</strong> <code>script_generation.py</code> fills a hook/body/call-to-action template from <code>templates.py</code> with that topic. Three templates ship out of the box: <code>problem_solution</code>, <code>listicle</code>, <code>myth_bust</code>.</li>
+<li><strong>Optionally polishes it with an LLM.</strong> If you run a local model (Ollama by default) and pass <code>--use-forge</code>, the script gets rewritten through it. Without one, you still get a complete script — the templates do the work.</li>
+<li><strong>Edits the video.</strong> <code>video_creation.py</code> turns each script line into a timed caption on a solid-color background with ffmpeg, then concatenates the clips into one silent vertical mp4.</li>
+</ul>
+<h2>Run it</h2>
+<pre><code>python3 main.py
+python3 main.py --topic &quot;home espresso setup&quot; --template listicle --style alt
+python3 main.py --use-forge   # polish with a local Ollama server at FORGE_ENDPOINT
+python3 selftest.py
+</code></pre>
+<p>You need <code>ffmpeg</code> on your PATH (<code>apt install ffmpeg</code> or <code>brew install ffmpeg</code>). Nothing else to install — the rest is Python 3.10+ standard library.</p>
+<h2>What it is not</h2>
+<ul>
+<li>Not a voiceover generator. There's no text-to-speech here; output is captioned slides, silent.</li>
+<li>Not a stock-footage editor. Backgrounds are solid colors from <code>templates.VIDEO_STYLES</code>, not b-roll.</li>
+<li>Not a social-trend scraper. It does not log into or scrape Reddit, Twitter/X, TikTok, or anything behind a login wall — that breaks platform rules and this project doesn't do it.</li>
+<li>Not a DM or spam tool, and it never posts anywhere automatically.</li>
+<li>Not tied to Codex or any paid API. The optional LLM step talks to any OpenAI-compatible endpoint, Ollama by default, at zero cost.</li>
+</ul>
+<h2>The honest limits</h2>
+<ul>
+<li>"Trending" means Hacker News front-page titles. That's a real, live, keyless signal — not a trend-prediction engine for your niche.</li>
+<li>Without a local LLM reachable at <code>FORGE_ENDPOINT</code>, the script is template-only. That's by design, not a bug: the whole point is that it still works with zero API keys.</li>
+<li>The video is a captioned slideshow, not cinematic editing. Three script templates and three visual styles ship by default — add your own in <code>templates.py</code>.</li>
+<li>Font lookup is tested on Linux with Liberation or DejaVu fonts installed; without one of those, captions render in ffmpeg's built-in fallback.</li>
+<li>This produces marketing-style practice copy from a template, not actual proof that any video "brings in customers." No one should take that claim on faith — including the original post's.</li>
+</ul>
+<h2>How it fits together</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config.py</code></td>
+<td>Env-driven settings: Forge LLM endpoint, output dir, video defaults</td>
+</tr>
+<tr>
+<td><code>scraper.py</code></td>
+<td>Keyless Hacker News topic scraper with offline fallback</td>
+</tr>
+<tr>
+<td><code>templates.py</code></td>
+<td>Script template library + visual style library</td>
+</tr>
+<tr>
+<td><code>script_generation.py</code></td>
+<td>Fills a template with a topic; optional LLM polish pass</td>
+</tr>
+<tr>
+<td><code>forge.py</code></td>
+<td>Stdlib client for any OpenAI-compatible chat endpoint (Ollama default)</td>
+</tr>
+<tr>
+<td><code>video_creation.py</code></td>
+<td>Renders captioned clips with ffmpeg and concatenates them</td>
+</tr>
+<tr>
+<td><code>main.py</code></td>
+<td>CLI that chains scraper → script → video</td>
+</tr>
+<tr>
+<td><code>selftest.py</code></td>
+<td>End-to-end test: real scraper, real ffmpeg render, canned LLM reply</td>
+</tr>
+</tbody>
+</table>
+<p>Built by Warboy. Free, and it stays free.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/video-marketing-automation">warboy176/video-marketing-automation on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
